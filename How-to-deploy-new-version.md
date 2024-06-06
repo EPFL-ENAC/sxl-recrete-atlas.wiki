@@ -25,15 +25,11 @@ After 5mins, you should see your changes onto [concrete-reuse-test.epfl.ch](conc
 
 
 # Then, Commit in 'main' branch to deploy in production
-1. Go in 'main' branch
+1. Go in the [Pull Requests tab](https://github.com/EPFL-ENAC/sxl-recrete-atlas/pulls)
 
-2. Naviguate to your file, and make your edits
+2. Find your edits from the dev branch and make a Pull Request
 
-3. Commit changes
+3. Merge Pull request !
 
-Use commit messages conventions based on [conventional commits](https://www.conventionalcommits.org/en/v1.0.0/)
-* New features : `feat(scope): details`
-* Big fixes : `fix(scope): details`
-
-4. A developer must validate the Pull Request (Your commit will automatically create a PR available [here](https://github.com/EPFL-ENAC/sxl-recrete-atlas/pulls) )
+4. A developer must validate to deploy in production - it will be faster if you tagged us in the comment of your PR ;) (via a PR in k8s)
 Then, you should see your changes onto [concrete-reuse.epfl.ch](concrete-reuse.epfl.ch)
