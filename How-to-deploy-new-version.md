@@ -1,6 +1,4 @@
-# Deploy new versions
-
-## First, and to test your modification : Commit in 'dev' branch to deploy in test
+# First, and to test your modification : Commit in 'dev' branch to deploy in test
 **1. Go in 'dev' branch**
 
 <img width="634" alt="Screenshot 2024-06-06 at 09 36 47" src="https://github.com/EPFL-ENAC/sxl-recrete-atlas/assets/18381609/c9e3ac9a-e7ac-4f6a-9716-5c757b819936">
@@ -26,7 +24,7 @@ You can check in GitHub actions that the deployment is under progress.
 After 5mins, you should see your changes onto [concrete-reuse-test.epfl.ch](concrete-reuse-test.epfl.ch)
 
 
-## Then, Commit in 'main' branch to deploy in production
+# Then, Commit in 'main' branch to deploy in production
 1. Go in 'main' branch
 
 2. Naviguate to your file, and make your edits
