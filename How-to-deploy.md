@@ -26,7 +26,7 @@ You can check in GitHub actions that the deployment is under progress.
 After 5mins, you should see your changes onto [concrete-reuse-test.epfl.ch](concrete-reuse-test.epfl.ch)
 
 
-## Commit in 'main' branch to deploy in production
+## Then, Commit in 'main' branch to deploy in production
 1. Go in 'main' branch
 
 2. Naviguate to your file, and make your edits
